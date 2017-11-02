@@ -1,1 +1,8 @@
 Instructions on how to install the necessary software for 3D Pointcloud processing with Microsoft Kinect.
+installation instructions java
+open cmd
+git clone https://github.com/OpenKinect/libfreenect
+close cmd
+C:/Users/%UserName%/libfreenect/wrappers/java/src/main/java and drag that into the src folder in your java project
+don't even bother trying maven it doesn't work :P 
+
