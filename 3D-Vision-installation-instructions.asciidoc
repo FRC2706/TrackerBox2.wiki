@@ -30,5 +30,3 @@ step one
 create a new project in eclipse and drag the code and libraries folder in
 add all jars in the libraries folder to the build path
 
-step 2 (this step is not done yet it will contain how to add all the natives)
-
