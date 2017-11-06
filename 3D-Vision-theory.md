@@ -1,0 +1,2 @@
+Good article and links to papers about how the Kinect 1 works.
+http://gmv.cast.uark.edu/scanning/hardware/microsoft-kinect-resourceshardware/
